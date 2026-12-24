@@ -2,8 +2,8 @@
 set -e
 
 BASE="https://raw.githubusercontent.com/tarek1902/OSCAM-NCAM/refs/heads/main"
-IPK="oscam-11989-emu-802.ipk"
-DEB="oscam-11989-emu-802.deb"
+IPK="oscam-12.82-emu-803.ipk"
+DEB="oscam-12.86-emu-803.deb"
 
 if command -v opkg >/dev/null 2>&1; then
     wget -qO "/tmp/$IPK" "$BASE/$IPK"
